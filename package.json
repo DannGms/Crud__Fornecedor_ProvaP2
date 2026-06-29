@@ -1,0 +1,25 @@
+{
+  "name": "crud__fornecedor_provap2",
+  "version": "1.0.0",
+  "description": "criação de um Crud Fornecedor  Prova P2 Linguagem Programação 2",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/DannGms/Crud__Fornecedor_ProvaP2.git"
+  },
+  "keywords": [],
+  "author": "Daniel Bernardo",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/DannGms/Crud__Fornecedor_ProvaP2/issues"
+  },
+  "homepage": "https://github.com/DannGms/Crud__Fornecedor_ProvaP2#readme",
+  "dependencies": {
+    "express": "^5.2.1",
+    "sqlite3": "^6.0.1"
+  }
+}
